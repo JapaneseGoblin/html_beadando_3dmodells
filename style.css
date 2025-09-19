@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+body, html {
+    height: 100%;
+    color: black;
+    font-family: "Roboto Flex", sans-serif;
+    font-weight: 200;
+}
+
+
+model-viewer {
+    width: 90%;
+    height: 90vh;
+}
+
+.full-height {
+    height: 100vh;
+}
+
+.col-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.full-width-btn {
+  display: block;
+  width: 200%;
+}
+
+
+.btn {
+  padding: 0;
+}
+
+
+
+.menu-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.menu-item {
+  border-radius: 20px;
+  padding: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.menu-item:hover {
+  background-color: #f0f0f0;
+  color: black;
+}
+
+.green-box {
+  background-color: rgba(130, 182, 183, 0.7); 
+  padding: 10px; 
+  margin: 10px; 
+  border-radius: 30px;
+}
+
+
+.black-box {
+  background-color: rgba(0, 0, 0, 0.7); 
+  padding: 10px; 
+  margin: 10px; 
+  color: white; 
+  border-radius: 30px;
+}
+
+.blue-box {
+  background-color: rgba(100, 126, 223, 0.7); 
+  padding: 10px; 
+  margin: 10px; 
+  color: white; 
+  border-radius: 30px;
+}
+
+.cream-box {
+  background-color: rgba(210, 208, 203, 0.7); 
+  padding: 10px; 
+  margin: 10px; 
+  border-radius: 30px;
+}
+
+td{
+  border: 1px solid white;
+}
+
+a, a:visited, a:hover, a:visited, a:active{
+  color: white;
+}
